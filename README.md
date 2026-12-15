@@ -1,16 +1,23 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/kong-still.svg">
+  <img src="assets/kong.svg" alt="Kong | Tools, AI art &amp; games">
+</picture>
 
-<!--
-**Kong-Tang/Kong-Tang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## ![](assets/heart.svg) About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Kong. I like building little tools that make everyday tasks easier, trying out ideas with AI art, and exploring games. I also study pharmacy as an undergraduate.
+
+## ![](assets/flask.svg) Research Interests
+
+I'm interested in scientific programming and computational chemistry, with a particular interest in AI-driven drug discovery (AIDD) and computer-aided drug design (CADD).
+
+## ![](assets/book.svg) Currently Learning
+
+I'm learning **Python** to build small tools and work with data. In my studies, I'm exploring bioactivity data analysis and the basics of computational drug design.
+
+## ![](assets/pad.svg) Tools & Technologies
+
+![AI art — In use](assets/ai-art.svg) ![Python — Learning](assets/python-learning.svg)
+
+![](assets/nap.svg)
